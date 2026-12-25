@@ -3,7 +3,7 @@
 // @namespace    http://tampermonkey.net/
 // @version      1.3.0
 // @description  Painel dentro do site da Vale para varrer datas disponíveis, horários e assentos livres por classe sem buscar dia por dia.
-// @author       Você
+// @author       Francis Santiago
 // @match        https://tremdepassageiros.vale.com/*
 // @grant        GM_addStyle
 // @grant        unsafeWindow
